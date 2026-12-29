@@ -1,0 +1,35 @@
+{
+ "repo": "430-south-korea-apis-for-agents-by-agentpopulation",
+ "title": "South Korea API endpoints",
+ "kind": "country",
+ "snapshot": "2026-12",
+ "run": "December 2026 run",
+ "rows": 437,
+ "unique_urls": 437,
+ "services": 11,
+ "formats": {
+  "json": 258,
+  "geojson": 179
+ },
+ "categories": {
+  "Government & Open Data": 275,
+  "Navigation & Geo/Maps": 137,
+  "Health": 25
+ },
+ "tested_range": {
+  "min": "2026-12-17",
+  "max": "2026-12-26"
+ },
+ "selection_rule": "rows where `country` is `KR` (the country code of the host, or the region the ArcGIS Online organisation gives for itself)",
+ "files": [
+  {
+   "name": "data/South_Korea_API_Endpoints_AgentPopulation_part01.csv.gz",
+   "rows": 437
+  }
+ ],
+ "run_totals": {
+  "tested": 7881313,
+  "passed": 6412717,
+  "empty": 363870
+ }
+}
